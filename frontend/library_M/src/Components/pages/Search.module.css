@@ -1,0 +1,123 @@
+/* Page container */
+.searchContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 3rem 1rem;
+  background-color: #f5f7fa;
+  min-height: 100vh;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Search form styling */
+.searchForm {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  width: 100%;
+  max-width: 600px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+/* Form heading */
+.heading {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #007bff;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Input and select fields */
+.input,
+.select {
+  padding: 0.75rem;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  transition: border-color 0.2s ease;
+}
+
+.input:focus,
+.select:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Search button */
+.button {
+  padding: 0.75rem;
+  font-size: 1rem;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.button:hover {
+  background-color: #0056b3;
+}
+
+/* Error message */
+.error {
+  color: #dc3545;
+  text-align: center;
+  margin-top: 1rem;
+  font-weight: 500;
+}
+
+/* Results container */
+.results {
+  margin-top: 3rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+/* Individual book card */
+.bookCard {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  width: 220px;
+  padding: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.06);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.bookCard:hover {
+  transform: translateY(-4px);
+}
+
+/* Book cover image */
+.coverImage {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin-bottom: 0.75rem;
+  object-fit: cover;
+}
+
+/* No result message */
+.noResult {
+  text-align: center;
+  font-style: italic;
+  color: #666;
+  margin-top: 2rem;
+  font-size: 1.1rem;
+}
+
+/* Result count */
+.resultCount {
+  text-align: center;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #333;
+}
